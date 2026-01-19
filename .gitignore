@@ -1,86 +1,45 @@
-target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
-
-### IntelliJ IDEA ###
-.idea/modules.xml
-.idea/jarRepositories.xml
-.idea/compiler.xml
-.idea/libraries/
-*.iws
-*.iml
-*.ipr
-
-### Eclipse ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### VS Code ###
-.vscode/
-
-### Mac OS ###
-.DS_Store
-
-### Windows ###
-Thumbs.db
-ehthumbs.db
-Desktop.ini
-
-### Linux ###
-*~
-
-### Java ###
+# Java
 *.class
-*.log
-*.ctxt
-.mtj.tmp/
-hs_err_pid*
-replay_pid*
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
 
-### Maven ###
+# Maven
+target/
 pom.xml.tag
 pom.xml.releaseBackup
 pom.xml.versionsBackup
-pom.xml.next
-release.properties
-dependency-reduced-pom.xml
-buildNumber.properties
-.mvn/timing.properties
+.releaseBackup
 
-### Docker ###
-.dockerignore
+# IntelliJ
+.idea/
+*.iml
 
-### Application Data ###
-events_*.json
-videos_catalog.json
+# VS Code
+.vscode/
 
-### Logs ###
+# Logs
 logs/
 *.log
 
-### Temporary Files ###
-*.tmp
-*.temp
-*.swp
-*.swo
+# OS files
+.DS_Store
+Thumbs.db
 
-### Database ###
-*.db
-*.sqlite
-*.sqlite3
+# Generated data
+events_100k.json
+videos_catalog.json
+
+# Node
+node_modules/
+
+# Misc
+*.swp
+*~
+
+# Keep at repo root
+
